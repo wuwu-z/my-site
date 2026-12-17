@@ -62,7 +62,7 @@ const pageTitles: Record<string, string> = {
 
 - 小标题：`SEO title studio`
 - 主标题：`标题生成工作台`
-- 描述：按固定词、类型和限制条件，从 8 个类目词库、468 个真实关键词中组合淘宝标题。
+- 描述：按固定词、类型和限制条件，从 9 个类目词库、545 个真实关键词中组合淘宝标题。
 - 主按钮：`打开标题生成器`，跳转 `/titles`
 - 次按钮：`了解本站`，跳转 `/about`
 
@@ -82,7 +82,7 @@ const pageTitles: Record<string, string> = {
 const siteDetails = [
   { label: '技术栈', value: 'React + Vite' },
   { label: '路由', value: 'HashRouter' },
-  { label: '数据', value: '8 类关键词库' },
+  { label: '数据', value: '9 类关键词库' },
   { label: '托管', value: 'GitHub Pages' },
 ]
 ```
@@ -305,6 +305,7 @@ const [fixedWord, setFixedWord] = useState(DEFAULT_FIXED_WORD)
 | 骑士靴 | 0 | 10.10 更新 | 源表为空 |
 | 棉鞋 | 1 | 10.10 更新 | 源表只有 1 条 |
 | 黏土 | 110 | 11.12 更新 | 可用 |
+| 浅口单鞋 | 77 | 12.17 更新 | 可用 |
 
 更新时：
 
